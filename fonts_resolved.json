@@ -1,0 +1,82 @@
+{
+  "resolved": [
+    {
+      "family": "JetBrains Mono",
+      "style": "Regular",
+      "font_style": "normal",
+      "font_weight": 400,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/JetBrainsMono_wght__1"
+      }
+    },
+    {
+      "family": "Sora",
+      "style": "Bold",
+      "font_style": "normal",
+      "font_weight": 700,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/Sora_wght__1"
+      }
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "Regular",
+      "font_style": "normal",
+      "font_weight": 400,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/HankenGrotesk_wght__1"
+      }
+    },
+    {
+      "family": "JetBrains Mono",
+      "style": "Medium",
+      "font_style": "normal",
+      "font_weight": 500,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/JetBrainsMono_wght__1"
+      }
+    },
+    {
+      "family": "Sora",
+      "style": "SemiBold",
+      "font_style": "normal",
+      "font_weight": 600,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/Sora_wght__1"
+      }
+    },
+    {
+      "family": "Sora",
+      "style": "Regular",
+      "font_style": "normal",
+      "font_weight": 400,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/Sora_wght__1"
+      }
+    },
+    {
+      "family": "JetBrains Mono",
+      "style": "Bold",
+      "font_style": "normal",
+      "font_weight": 700,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/JetBrainsMono_wght__1"
+      }
+    }
+  ],
+  "blocked": []
+}

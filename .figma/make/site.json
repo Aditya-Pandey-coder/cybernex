@@ -1,0 +1,10 @@
+{
+  "description": "Create captivating, responsive landing pages with a futuristic cyborg theme, featuring engaging animations and modern design for enhanced user experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

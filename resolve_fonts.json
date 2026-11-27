@@ -1,0 +1,46 @@
+{
+  "fonts": [
+    {
+      "family": "JetBrains Mono",
+      "style": "Regular",
+      "fontId": "JetBrainsMono_wght__1",
+      "cssFamily": "JetBrains Mono:Regular"
+    },
+    {
+      "family": "Sora",
+      "style": "Bold",
+      "fontId": "Sora_wght__1",
+      "cssFamily": "Sora:Bold"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "Regular",
+      "fontId": "HankenGrotesk_wght__1",
+      "cssFamily": "Hanken Grotesk:Regular"
+    },
+    {
+      "family": "JetBrains Mono",
+      "style": "Medium",
+      "fontId": "JetBrainsMono_wght__1",
+      "cssFamily": "JetBrains Mono:Medium"
+    },
+    {
+      "family": "Sora",
+      "style": "SemiBold",
+      "fontId": "Sora_wght__1",
+      "cssFamily": "Sora:SemiBold"
+    },
+    {
+      "family": "Sora",
+      "style": "Regular",
+      "fontId": "Sora_wght__1",
+      "cssFamily": "Sora:Regular"
+    },
+    {
+      "family": "JetBrains Mono",
+      "style": "Bold",
+      "fontId": "JetBrainsMono_wght__1",
+      "cssFamily": "JetBrains Mono:Bold"
+    }
+  ]
+}
